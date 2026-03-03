@@ -31,7 +31,7 @@ const Achievements = () => {
             <div className={styles.list}>
                 <WorkCard src={nit} alt={'Placement Representative'} heading={'Placement Representative'} position={'NIT Jalandhar'} detail1={'2023-24'} achievement />
                 <WorkCard src={microsoft} alt={'Microsoft Engage 2022'} heading={'Microsoft Engage 2022'} position={'Mentee'} achievement button link1={'https://github.com/vanshitadev10/Microsoft-Engage2022-Face-Recognition-App'} btn1='Have A Look At Project' />
-                <WorkCard heading={'Certificates & Badges'} position={'Please click on the link below to view my certificates'} achievement button link1={'https://drive.google.com/drive/folders/1KL_HZC0vAVTWmi5PrHXJNlkmAs1nUPwO?usp=sharing'} link2={'https://www.credly.com/users/vanshita-dev.d207358'} btn1='Certificates' btn2='Credly Badges' />
+                <WorkCard heading={'Certificates & Badges'} position={'Please click on the button below to view my certificates & Badges'} achievement button link1={'https://drive.google.com/drive/folders/1KL_HZC0vAVTWmi5PrHXJNlkmAs1nUPwO?usp=sharing'} link2={'https://www.credly.com/users/vanshita-dev.d207358'} btn1='Certificates' btn2='Credly Badges' />
             </div>
         </div>
     );
