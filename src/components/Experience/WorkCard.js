@@ -19,13 +19,14 @@ const WorkCard = props => {
 
     return (
         <div data-aos='flip-left' data-aos-duration='700' data-aos-easing='ease-in-out' data-aos-once='true' data-aos-offset='100'>
-            <Card className={styles.workcard} mode={props.mode}>
+            <Card className={`${styles.workcard} ${props.achievement ? styles.height_achievement : styles.height_experience}`} mode={props.mode} Style={{height: props.achievement ? '25rem': '36rem'}}>
                 <img src={props.src} alt={props.alt} />
                 <div>
                     <h1>{props.heading}</h1>
                     <h2 style={{ fontWeight: !modeCtx.mode ? 'bold' : 'normal' }}>{props.position}</h2>
                     <h3 style={{ fontWeight: !modeCtx.mode ? 'bold' : 'normal' }}>{props.duration}</h3>
-                    <p style={{ fontWeight: !modeCtx.mode ? 'bold' : 'normal' }}>{props.detail}</p>
+                    <p style={{ fontWeight: !modeCtx.mode ? 'bold' : 'normal' }}>{props.detail1}</p>
+                    {props.detail2 && <p style={{ fontWeight: !modeCtx.mode ? 'bold' : 'normal' }}>{props.detail2}</p>}
                     {props.button && <Button onClick={() => setLink(`${props.link1}`)}>{props.btn1}</Button>}
                     {props.btn2 && <Button onClick={() => setLink(`${props.link2}`)}>{props.btn2}</Button>}
                 </div>

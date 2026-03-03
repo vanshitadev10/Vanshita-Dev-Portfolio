@@ -33,11 +33,11 @@ const IntroSection = () => {
                         </span>
                     </h1>
                 </section>
-                <h2>I design & build user interfaces from small business sites to rich interactive web apps.</h2>
-                <p style={{ fontWeight: !modeCtx.mode ? 'bold' : 'normal' }}>I am a Frontend Web Developer with experience of building web applications with React.js {/* / Next.js  */}/ Javascript and some other cool libraries, custom plugins, animations and frameworks.</p>
+                <h2>I don’t just build interfaces, I build products people actually use!</h2>
+                <p style={{ fontWeight: !modeCtx.mode ? 'bold' : 'normal' }}>I’m a Software developer focused on building scalable web and mobile applications with real-world impact.<br></br>I focus on clean architecture, performance, and seamless user experience with an ownership-driven approach to delivery.<br></br><strong>Talked enough! Let’s build something that actually works.</strong></p>
                 <IconButtons inverse />
                 <div className={styles.intro__btn}>
-                    <Button id='btn4' onClick={() => setLink('https://drive.google.com/file/d/1uy2IRj2Kble5B-uzycWYQXrkmCdL2uyC/view?usp=sharing')}>MY RESUME</Button>
+                    <Button id='btn4' onClick={() => setLink('https://drive.google.com/file/d/1drY0doVh6297BxjcPz6M_C0NECU4tgmq/view?usp=drive_link')}>MY RESUME</Button>
                     <a href='#contact' alt='Contact Me'><Button id='btn5'>CONTACT ME</Button></a>
                 </div>
             </aside>

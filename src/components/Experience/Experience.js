@@ -1,9 +1,8 @@
 import { useContext } from 'react';
 
 import ModeChangeContext from '../../store/mode-change-context';
+import ibm from '../../assets/IBM-logo.png';
 import mastork from '../../assets/mastork.png';
-import nit from '../../assets/NITJ-logo.png';
-import skillypandaz from '../../assets/skillypandaz.png';
 import WorkCard from './WorkCard';
 import styles from './PastWork.module.css'
 
@@ -25,12 +24,11 @@ const Experience = () => {
         <div className={styles.section} id='experience' style={!modeCtx.mode ? styleLight : styleDark}>
             <div>
                 <h1 className={styles.heading}>Experience</h1>
-                <p className={styles.detail} style={{ fontWeight: !modeCtx.mode ? 'bold' : 'normal' }}>My Experience as a Front-end Web Developer...</p>
+                <p className={styles.detail} style={{ fontWeight: !modeCtx.mode ? 'bold' : 'normal' }}>I don’t just build features. I build things that don’t break in production!</p>
             </div>
             <div className={styles.list}>
-                <WorkCard src={mastork} alt={'Mastork Technologies'} heading={'Mastork Technologies'} duration={'May 2023 - July 2023'} position={'Front-End Developer'} detail={'Responsible for creating clean and well-tested react components according to specifications, working with the design team to reproduce the design and interacting with the back-end team to integrate the front-end with the Node.js back-end.'} button link1={'https://spotlet.in'} btn1='Project Website' />
-                <WorkCard src={nit} alt={'NIT Jalandhar'} heading={'ECE Department NITJ'} duration={'2022 - Present'} position={'Front-End Developer'} detail={'Responsible for expanding features and creating a website producing smoother operations which enhance user engagement and contains interactive features. Contributed in:'} button link1={'https://www.nitj.ac.in/ece/'} btn1='Official Website' link2={'https://www.nitj.ac.in/WREC23/index.html'} btn2='Women Researchers In Electronics & Computing Website' />
-                <WorkCard src={skillypandaz} alt={'Skilly Pandaz'} heading={'Skilly Pandaz'} duration={'2021 - Present'} position={'Front-End Developer'} detail={'Responsible for producing visual elements by translating UI/UX design wireframes into code and thus producing high quality, reusable markup using React.js, Javascript, CSS3, HTML5.'} button link1={'https://github.com/goellavish10/project-repo'} btn1='Project (ATC Couriers)' />
+                <WorkCard src={ibm} alt={'IBM'} heading={'IBM'} duration={'July 2024 - Present'} position={'Application Developer'} detail1={'Delivered and optimized production-grade application features, improving system performance and enabling seamless integrations across services.'} detail2={'Led L2 production support for multiple lending applications, ensuring high availability, rapid incident resolution, and zero critical business disruption.'} />
+                <WorkCard src={mastork} alt={'Mastork Tech.'} heading={'Mastork Tech.'} duration={'May 2023 - July 2023'} position={'Front-End Developer Intern'} detail1={'Built responsive and scalable user interfaces, turning design concepts into high-performance components and collaborating across teams to deliver seamless, production-ready user experiences.'} button link1={'https://spotlet.in'} btn1='Project Website' />
             </div>
         </div>
     );

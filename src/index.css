@@ -3,8 +3,10 @@
 :root {
     --body_blue: #181e2a;
     --nav_blue: #0e131f;
-    --light_blue: #9ab6f2;
+    --light_blue: #a0bcfb;
+    --light_blue_hover: #d3e0ff;
     --light_grey: #aaaaaab0;
+    --light_grey_button: #c3c3c3;
     --light_purple: #8681e9;
     --light_mode_grey: #868686;
 }
