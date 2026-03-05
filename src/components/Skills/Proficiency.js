@@ -3,7 +3,6 @@ import 'aos/dist/aos.css';
 
 import ModeChangeContext from '../../store/mode-change-context';
 import styles from './Skills.module.css';
-import Aos from 'aos';
 
 const Proficiency = () => {
 

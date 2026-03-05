@@ -31,7 +31,7 @@ const Header = () => {
 
     useEffect(() => {
         modeCtx.changeMode(darkMode);
-    }, [darkMode]);
+    }, [darkMode, modeCtx]);
 
 
     return (

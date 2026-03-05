@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 
 const useWindowSize = () => {
 
@@ -21,7 +21,7 @@ const useWindowSize = () => {
         return () => {
             window.removeEventListener('resize', handleWindowResize);
         };
-    }, []);
+    }, [windowSize]);
 
 
     return {

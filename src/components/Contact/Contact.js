@@ -46,7 +46,7 @@ const Contact = () => {
         }, [5]);
 
         return () => clearInterval(interval);
-    }, [margin, pause]);
+    }, [margin, pause, windowSize]);
 
     const styleLight = {
         background: '#fff',

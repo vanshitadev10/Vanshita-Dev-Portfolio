@@ -1,4 +1,4 @@
-import { useContext, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useContext, useLayoutEffect, useRef, useState } from 'react';
 import 'aos/dist/aos.css';
 
 import ModeChangeContext from '../../store/mode-change-context';
