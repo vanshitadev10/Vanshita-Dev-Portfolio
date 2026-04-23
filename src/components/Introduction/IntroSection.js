@@ -37,7 +37,7 @@ const IntroSection = () => {
                 <p style={{ fontWeight: !modeCtx.mode ? 'bold' : 'normal' }}>I’m a Software developer focused on building scalable web and mobile applications with real-world impact.<br></br>I focus on clean architecture, performance, and seamless user experience with an ownership-driven approach to delivery.<br></br><strong>Talked enough! Let’s build something that actually works.</strong></p>
                 <IconButtons inverse />
                 <div className={styles.intro__btn}>
-                    <Button id='btn4' onClick={() => setLink('https://drive.google.com/file/d/1drY0doVh6297BxjcPz6M_C0NECU4tgmq/view?usp=drive_link')}>MY RESUME</Button>
+                    <Button id='btn4' onClick={() => setLink('https://drive.google.com/file/d/1YrIk7jiHJdxLxDzBsPlnVHVuzKYuN2qx/view?usp=drive_link')}>MY RESUME</Button>
                     <a href='#contact' alt='Contact Me'><Button id='btn5'>CONTACT ME</Button></a>
                 </div>
             </aside>
