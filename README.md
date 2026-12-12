@@ -1,70 +1,48 @@
-# Getting Started with Create React App
+# Vanshita Dev · Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Personal portfolio of Vanshita Dev, Software Developer at IBM.
 
-## Available Scripts
+Live site: https://vanshita-dev-portfolio.vercel.app/
 
-In the project directory, you can run:
+## Stack
 
-### `npm start`
+- React 19 and TypeScript, built with Vite
+- Plain CSS with light and dark themes (follows the system setting, with a toggle that is remembered)
+- No UI or animation libraries; scroll reveals use `IntersectionObserver` and respect reduced-motion settings
+- Deployed on Vercel
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Run it locally
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Needs Node.js 20.19 or newer.
 
-### `npm test`
+```bash
+npm install
+npm run dev
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Open the address Vite prints (usually http://localhost:5173).
 
-### `npm run build`
+```bash
+npm run build     # type-check and build into dist/
+npm run preview   # serve the production build locally
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Updating the content
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+All text lives in [`src/data/content.ts`](src/data/content.ts): the intro, stats, experience, projects, skills, education, certifications and links. Components in `src/components/` only handle layout, so most updates are a one-file edit.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **Resume button:** set `site.resumeUrl` to a public link of your resume (for example a Google Drive file shared as "Anyone with the link"). The Resume buttons stay hidden while it is empty.
+- **Photo:** replace `src/assets/vanshita.jpg`.
+- **Search and link previews:** the title, description and preview tags are in `index.html`; the preview image is `public/og-image.jpg` (1200×630).
 
-### `npm run eject`
+## Project layout
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```
+index.html              page head: SEO, link previews, fonts, theme script
+public/                 icons, preview image, manifest, robots.txt, sitemap.xml
+src/data/content.ts     all site text and links
+src/components/         Header, Hero, Experience, Projects, Skills, Education, Contact
+src/hooks/              theme, scroll reveal, active section in the nav
+src/styles.css          all styles and theme colors
+vercel.json             Vercel build settings
+```
