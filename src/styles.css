@@ -471,7 +471,7 @@ ol {
 .portrait img {
   width: 100%;
   height: auto;
-  aspect-ratio: 698 / 734;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
   border-radius: 30px;
   background: var(--surface-2);

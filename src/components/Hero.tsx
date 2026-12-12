@@ -56,7 +56,7 @@ export function Hero() {
 
         <div className="hero__portrait reveal">
           <div className="portrait">
-            <img src={portrait} alt="Portrait of Vanshita Dev" width={698} height={734} fetchPriority="high" />
+            <img src={portrait} alt="Portrait of Vanshita Dev" width={800} height={1000} fetchPriority="high" />
           </div>
         </div>
       </div>
